@@ -53,22 +53,6 @@ O projeto está organizado em três notebooks Jupyter:
    2. `02_exploracao_visualizacao.ipynb`  
    3. `03_insights_regionais.ipynb`  
 
-## 📂 Estrutura de Pastas
-
-project/
-│
-├─ data/
-│ ├─ raw/ # Bases originais baixadas do Kaggle
-│ └─ processed/ # Bases limpas e tratadas
-│
-├─ notebooks/
-│ ├─ 01_coleta_limpeza.ipynb
-│ ├─ 02_exploracao_visualizacao.ipynb
-│ └─ 03_insights_regionais.ipynb
-│
-└─ README.md
-
-
 ## Observações
 
 - Todo o código está comentado para facilitar a compreensão.  
